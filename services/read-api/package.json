@@ -12,13 +12,13 @@
   "dependencies": {
     "@bird-watch/db-client": "*",
     "@bird-watch/shared-types": "*",
-    "@hono/node-server": "^2.0.5",
-    "hono": "^4.12.26"
+    "@hono/node-server": "^2.0.10",
+    "hono": "^4.12.30"
   },
   "devDependencies": {
     "@testcontainers/postgresql": "^10.7.0",
-    "testcontainers": "^12.0.3",
-    "tsx": "^4.22.4",
-    "vitest": "^4.1.9"
+    "testcontainers": "^12.0.4",
+    "tsx": "^4.23.1",
+    "vitest": "^4.1.10"
   }
 }
