@@ -14,8 +14,8 @@
   },
   "devDependencies": {
     "@testcontainers/postgresql": "^10.7.0",
-    "@types/pg": "^8.11.0",
-    "testcontainers": "^12.0.3",
-    "vitest": "^4.1.9"
+    "@types/pg": "^8.20.3",
+    "testcontainers": "^12.0.4",
+    "vitest": "^4.1.10"
   }
 }
