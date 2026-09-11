@@ -10,7 +10,7 @@
     "ingest:local": "tsx src/cli.ts"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1073.0",
+    "@aws-sdk/client-s3": "^3.1127.0",
     "@bird-watch/db-client": "*",
     "@bird-watch/geo": "*",
     "@bird-watch/shared-types": "*",
@@ -20,9 +20,9 @@
   },
   "devDependencies": {
     "@testcontainers/postgresql": "^10.7.0",
-    "msw": "^2.14.6",
-    "testcontainers": "^12.0.3",
-    "tsx": "^4.22.4",
-    "vitest": "^4.1.9"
+    "msw": "^2.15.0",
+    "testcontainers": "^12.1.0",
+    "tsx": "^4.23.13",
+    "vitest": "^4.1.11"
   }
 }
